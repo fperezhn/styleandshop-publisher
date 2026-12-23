@@ -1,0 +1,427 @@
+# Style & Shop content calendar. Times are Honduras time (-06:00).
+# Nothing publishes until a post has approved: true.
+# When a one-of-a-kind item sells, add its code under sold: and it comes out of every post still to go.
+# [ENLACE] becomes the WhatsApp link on Facebook and "enlace en la bio" on Instagram.
+# Stories: carousels post their cover as a story; product stories for WhatsApp Status stay in the media folder.
+hashtags: '#StyleAndShopHN #RegalosDeNavidad #Honduras #ModaHonduras'
+sold: []
+posts:
+- id: 2026-12-22-1200
+  at: '2026-12-22T12:00:00-06:00'
+  approved: false
+  title: Carrusel Guía de regalos navideños
+  codes:
+  - SS12
+  - SS06
+  - SS16
+  - SS47
+  - SS51
+  - SS03
+  - SS32
+  - SS44
+  caption: |-
+    ¿Todavía te falta un regalo? 🎁 Armamos una guía con 8 ideas para mamá, tu pareja, tu amiga y hasta para quien lo tiene todo. Desliza y elige el tuyo 👉
+
+    Escríbenos con el código del producto y te lo apartamos. Precios por inbox o WhatsApp: [ENLACE]
+
+    Piezas únicas, se van rápido.
+  feed:
+  - media/2026-12-navidad/22dic_1200pm/00_portada.jpg
+  - media/2026-12-navidad/22dic_1200pm/01_SS12.jpg
+  - media/2026-12-navidad/22dic_1200pm/02_SS06.jpg
+  - media/2026-12-navidad/22dic_1200pm/03_SS16.jpg
+  - media/2026-12-navidad/22dic_1200pm/04_SS47.jpg
+  - media/2026-12-navidad/22dic_1200pm/05_SS51.jpg
+  - media/2026-12-navidad/22dic_1200pm/06_SS03.jpg
+  - media/2026-12-navidad/22dic_1200pm/07_SS32.jpg
+  - media/2026-12-navidad/22dic_1200pm/08_SS44.jpg
+  stories:
+  - media/2026-12-navidad/22dic_1200pm/historia_00_portada.jpg
+- id: 2026-12-22-1900
+  at: '2026-12-22T19:00:00-06:00'
+  approved: false
+  title: Bolso Nine West blanco
+  codes:
+  - SS12
+  caption: |-
+    Del trabajo a la cena de Nochebuena con el mismo bolso ✨ Nine West blanco con textura tejida, asas dobles y correa larga. Incluye la cartera naranja con cadena dorada.
+
+    Regalo ideal para mamá o tu esposa. Precio por inbox o WhatsApp con el código SS12: [ENLACE]
+  feed:
+  - media/2026-12-navidad/22dic_700pm/01_SS12.jpg
+  stories:
+  - media/2026-12-navidad/22dic_700pm/historia_01_SS12.jpg
+- id: 2026-12-23-1200
+  at: '2026-12-23T12:00:00-06:00'
+  approved: false
+  title: Carrusel Bolsos para regalar
+  codes:
+  - SS05
+  - SS07
+  - SS08
+  - SS09
+  - SS10
+  - SS13
+  - SS14
+  - SS15
+  caption: |-
+    Un bolso de marca nunca falla 👜 Nine West, GUESS y Tommy Hilfiger: totes con cartera incluida, bolsos cruzados y clásicos para todos los días. Desliza 👉
+
+    Cada uno tiene su código. Escríbenos con el tuyo: [ENLACE]
+  feed:
+  - media/2026-12-navidad/23dic_1200pm/00_portada.jpg
+  - media/2026-12-navidad/23dic_1200pm/01_SS05.jpg
+  - media/2026-12-navidad/23dic_1200pm/02_SS07.jpg
+  - media/2026-12-navidad/23dic_1200pm/03_SS08.jpg
+  - media/2026-12-navidad/23dic_1200pm/04_SS09.jpg
+  - media/2026-12-navidad/23dic_1200pm/05_SS10.jpg
+  - media/2026-12-navidad/23dic_1200pm/06_SS13.jpg
+  - media/2026-12-navidad/23dic_1200pm/07_SS14.jpg
+  - media/2026-12-navidad/23dic_1200pm/08_SS15.jpg
+  stories:
+  - media/2026-12-navidad/23dic_1200pm/historia_00_portada.jpg
+- id: 2026-12-23-1900
+  at: '2026-12-23T19:00:00-06:00'
+  approved: false
+  title: Set de 4 tazas Moscow Mule
+  codes:
+  - SS47
+  caption: |-
+    Para los que aman recibir en casa 🥂 Cuatro tazas doradas de acabado martillado, en su caja de regalo. Listas para la cena de Nochebuena.
+
+    Código SS47: [ENLACE]
+  feed:
+  - media/2026-12-navidad/23dic_700pm/01_SS47.jpg
+  stories:
+  - media/2026-12-navidad/23dic_700pm/historia_01_SS47.jpg
+- id: 2026-12-24-0900
+  at: '2026-12-24T09:00:00-06:00'
+  approved: false
+  title: Flats Michael Kors negras
+  codes:
+  - SS16
+  caption: |-
+    Último día para el regalo de Navidad 🎄 Baletas Michael Kors con monograma MK y emblema plateado, talla 7. Abiertos de 8:00 a. m. a 8:00 p. m.
+
+    Apártalas hoy con el código SS16: [ENLACE]
+  feed:
+  - media/2026-12-navidad/24dic_900am/01_SS16.jpg
+  stories:
+  - media/2026-12-navidad/24dic_900am/historia_01_SS16.jpg
+- id: 2026-12-24-1200
+  at: '2026-12-24T12:00:00-06:00'
+  approved: false
+  title: Carrusel Mochilas de marca
+  codes:
+  - SS01
+  - SS02
+  - SS03
+  - SS04
+  - SS11
+  caption: |-
+    ¿Regalo para la hija, la sobrina o la universitaria? 🎒 Mochilas Tommy Hilfiger y más: monograma, rayas y mini mochila con tarjetero. Desliza 👉
+
+    Hoy abrimos hasta las 8:00 p. m. Escríbenos con el código: [ENLACE]
+  feed:
+  - media/2026-12-navidad/24dic_1200pm/00_portada.jpg
+  - media/2026-12-navidad/24dic_1200pm/01_SS01.jpg
+  - media/2026-12-navidad/24dic_1200pm/02_SS02.jpg
+  - media/2026-12-navidad/24dic_1200pm/03_SS03.jpg
+  - media/2026-12-navidad/24dic_1200pm/04_SS04.jpg
+  - media/2026-12-navidad/24dic_1200pm/05_SS11.jpg
+  stories:
+  - media/2026-12-navidad/24dic_1200pm/historia_00_portada.jpg
+- id: 2026-12-25-1000
+  at: '2026-12-25T10:00:00-06:00'
+  approved: false
+  title: Saludo Feliz Navidad
+  codes: []
+  caption: |-
+    ¡Feliz Navidad! 🎄 Gracias por elegirnos este año y por dejarnos ser parte de sus regalos. Que hoy sea un día lleno de familia, paz y alegría.
+
+    Con cariño, la familia Style & Shop.
+  feed:
+  - media/2026-12-navidad/25dic_1000am/1_feed.jpg
+  stories:
+  - media/2026-12-navidad/25dic_1000am/historia.jpg
+- id: 2026-12-26-1200
+  at: '2026-12-26T12:00:00-06:00'
+  approved: false
+  title: Carrusel Tenis Nike
+  codes:
+  - SS33
+  - SS35
+  - SS37
+  - SS38
+  - SS39
+  - SS40
+  - SS41
+  caption: |-
+    Arranca el 2027 en movimiento 👟 Siete pares de tenis Nike para correr, entrenar o el día a día. Desliza y encuentra el tuyo 👉
+
+    Pregúntanos por tallas y precios con el código: [ENLACE]
+  feed:
+  - media/2026-12-navidad/26dic_1200pm/00_portada.jpg
+  - media/2026-12-navidad/26dic_1200pm/01_SS33.jpg
+  - media/2026-12-navidad/26dic_1200pm/02_SS35.jpg
+  - media/2026-12-navidad/26dic_1200pm/03_SS37.jpg
+  - media/2026-12-navidad/26dic_1200pm/04_SS38.jpg
+  - media/2026-12-navidad/26dic_1200pm/05_SS39.jpg
+  - media/2026-12-navidad/26dic_1200pm/06_SS40.jpg
+  - media/2026-12-navidad/26dic_1200pm/07_SS41.jpg
+  stories:
+  - media/2026-12-navidad/26dic_1200pm/historia_00_portada.jpg
+- id: 2026-12-26-1900
+  at: '2026-12-26T19:00:00-06:00'
+  approved: false
+  title: Tote GUESS rosa
+  codes:
+  - SS06
+  caption: |-
+    Ya diste regalos. Ahora te toca a ti 💖 Tote GUESS rosa con el monograma G en relieve, asas cortas y largas y bolsillo frontal.
+
+    Código SS06: [ENLACE]
+  feed:
+  - media/2026-12-navidad/26dic_700pm/01_SS06.jpg
+  stories:
+  - media/2026-12-navidad/26dic_700pm/historia_01_SS06.jpg
+- id: 2026-12-27-1200
+  at: '2026-12-27T12:00:00-06:00'
+  approved: false
+  title: Carrusel Para tu hogar
+  codes:
+  - SS47
+  - SS49
+  - SS48
+  - SS53
+  - SS52
+  - SS55
+  - SS51
+  - SS50
+  - SS56
+  - SS54
+  caption: |-
+    Recibe el Año Nuevo con la casa lista ✨ Tazas Moscow Mule, hielera, saleros de cobre, bandejas, reloj y piezas decorativas doradas. Desliza 👉
+
+    Escríbenos con el código del que te guste: [ENLACE]
+  feed:
+  - media/2026-12-navidad/27dic_1200pm/00_portada.jpg
+  - media/2026-12-navidad/27dic_1200pm/01_SS47.jpg
+  - media/2026-12-navidad/27dic_1200pm/02_SS49.jpg
+  - media/2026-12-navidad/27dic_1200pm/03_SS48.jpg
+  - media/2026-12-navidad/27dic_1200pm/04_SS53.jpg
+  - media/2026-12-navidad/27dic_1200pm/05_SS52.jpg
+  - media/2026-12-navidad/27dic_1200pm/06_SS55.jpg
+  - media/2026-12-navidad/27dic_1200pm/07_SS51.jpg
+  - media/2026-12-navidad/27dic_1200pm/08_SS50.jpg
+  - media/2026-12-navidad/27dic_1200pm/09_SS56.jpg
+  - media/2026-12-navidad/27dic_1200pm/10_SS54.jpg
+  stories:
+  - media/2026-12-navidad/27dic_1200pm/historia_00_portada.jpg
+  feed_facebook:
+  - media/2026-12-navidad/27dic_1200pm/01_SS47.jpg
+  - media/2026-12-navidad/27dic_1200pm/02_SS49.jpg
+  - media/2026-12-navidad/27dic_1200pm/03_SS48.jpg
+  - media/2026-12-navidad/27dic_1200pm/04_SS53.jpg
+  - media/2026-12-navidad/27dic_1200pm/05_SS52.jpg
+  - media/2026-12-navidad/27dic_1200pm/06_SS55.jpg
+  - media/2026-12-navidad/27dic_1200pm/07_SS51.jpg
+  - media/2026-12-navidad/27dic_1200pm/08_SS50.jpg
+  - media/2026-12-navidad/27dic_1200pm/09_SS56.jpg
+  - media/2026-12-navidad/27dic_1200pm/10_SS54.jpg
+- id: 2026-12-27-1900
+  at: '2026-12-27T19:00:00-06:00'
+  approved: false
+  title: Reloj de mesa dorado
+  codes:
+  - SS51
+  caption: |-
+    Año nuevo, espacio renovado ⏰ Reloj de mesa con aro dorado y carátula tipo mármol. Luce en el escritorio, la mesa de noche o la repisa.
+
+    Código SS51: [ENLACE]
+  feed:
+  - media/2026-12-navidad/27dic_700pm/01_SS51.jpg
+  stories:
+  - media/2026-12-navidad/27dic_700pm/historia_01_SS51.jpg
+- id: 2026-12-28-1200
+  at: '2026-12-28T12:00:00-06:00'
+  approved: false
+  title: Carrusel Tenis Adidas
+  codes:
+  - SS31
+  - SS32
+  - SS22
+  - SS23
+  - SS26
+  - SS30
+  - SS34
+  caption: |-
+    Los clásicos nunca fallan ⚡ Superstar blancos y plateados, más tenis Adidas para entrenar y caminar. Desliza 👉
+
+    Pregúntanos por tallas y precios con el código: [ENLACE]
+  feed:
+  - media/2026-12-navidad/28dic_1200pm/00_portada.jpg
+  - media/2026-12-navidad/28dic_1200pm/01_SS31.jpg
+  - media/2026-12-navidad/28dic_1200pm/02_SS32.jpg
+  - media/2026-12-navidad/28dic_1200pm/03_SS22.jpg
+  - media/2026-12-navidad/28dic_1200pm/04_SS23.jpg
+  - media/2026-12-navidad/28dic_1200pm/05_SS26.jpg
+  - media/2026-12-navidad/28dic_1200pm/06_SS30.jpg
+  - media/2026-12-navidad/28dic_1200pm/07_SS34.jpg
+  stories:
+  - media/2026-12-navidad/28dic_1200pm/historia_00_portada.jpg
+- id: 2026-12-28-1900
+  at: '2026-12-28T19:00:00-06:00'
+  approved: false
+  title: Mocasines ALDO café
+  codes:
+  - SS20
+  caption: |-
+    Arranca enero con el pie derecho 👞 Mocasines ALDO café, talla 7½, con tacón bajo y detalle metálico. Cómodos como un flat, elegantes para la oficina.
+
+    Código SS20: [ENLACE]
+  feed:
+  - media/2026-12-navidad/28dic_700pm/01_SS20.jpg
+  stories:
+  - media/2026-12-navidad/28dic_700pm/historia_01_SS20.jpg
+- id: 2026-12-29-1200
+  at: '2026-12-29T12:00:00-06:00'
+  approved: false
+  title: Carrusel Más tenis de marca
+  codes:
+  - SS24
+  - SS36
+  - SS28
+  - SS29
+  - SS27
+  - SS19
+  - SS25
+  caption: |-
+    Reebok, Puma, New Balance, Fila y Tommy Hilfiger 👟 Un par para cada estilo, listos para estrenar en Año Nuevo. Desliza 👉
+
+    Pregúntanos por tallas y precios con el código: [ENLACE]
+  feed:
+  - media/2026-12-navidad/29dic_1200pm/00_portada.jpg
+  - media/2026-12-navidad/29dic_1200pm/01_SS24.jpg
+  - media/2026-12-navidad/29dic_1200pm/02_SS36.jpg
+  - media/2026-12-navidad/29dic_1200pm/03_SS28.jpg
+  - media/2026-12-navidad/29dic_1200pm/04_SS29.jpg
+  - media/2026-12-navidad/29dic_1200pm/05_SS27.jpg
+  - media/2026-12-navidad/29dic_1200pm/06_SS19.jpg
+  - media/2026-12-navidad/29dic_1200pm/07_SS25.jpg
+  stories:
+  - media/2026-12-navidad/29dic_1200pm/historia_00_portada.jpg
+- id: 2026-12-29-1900
+  at: '2026-12-29T19:00:00-06:00'
+  approved: false
+  title: Bolso Nine West blanco (repetición)
+  codes:
+  - SS12
+  caption: |-
+    ¿Ya tienes el look para la cena de fin de año? 🥂 El bolso Nine West blanco, con su cartera naranja incluida, va de mano para la cena y cruzado para el día.
+
+    Código SS12: [ENLACE]
+  feed:
+  - media/2026-12-navidad/29dic_700pm/01_SS12.jpg
+  stories:
+  - media/2026-12-navidad/29dic_700pm/historia_01_SS12.jpg
+- id: 2026-12-30-1200
+  at: '2026-12-30T12:00:00-06:00'
+  approved: false
+  title: Carrusel Flats, sandalias y más
+  codes:
+  - SS16
+  - SS42
+  - SS17
+  - SS20
+  - SS18
+  - SS21
+  - SS43
+  - SS44
+  - SS45
+  - SS46
+  caption: |-
+    Para la cena, la playa y el paseo ☀️ Flats Michael Kors, mocasines ALDO, sandalias Nike y Tommy Hilfiger, camisetas y gorras. Desliza 👉
+
+    Escríbenos con el código: [ENLACE]
+  feed:
+  - media/2026-12-navidad/30dic_1200pm/00_portada.jpg
+  - media/2026-12-navidad/30dic_1200pm/01_SS16.jpg
+  - media/2026-12-navidad/30dic_1200pm/02_SS42.jpg
+  - media/2026-12-navidad/30dic_1200pm/03_SS17.jpg
+  - media/2026-12-navidad/30dic_1200pm/04_SS20.jpg
+  - media/2026-12-navidad/30dic_1200pm/05_SS18.jpg
+  - media/2026-12-navidad/30dic_1200pm/06_SS21.jpg
+  - media/2026-12-navidad/30dic_1200pm/07_SS43.jpg
+  - media/2026-12-navidad/30dic_1200pm/08_SS44.jpg
+  - media/2026-12-navidad/30dic_1200pm/09_SS45.jpg
+  - media/2026-12-navidad/30dic_1200pm/10_SS46.jpg
+  stories:
+  - media/2026-12-navidad/30dic_1200pm/historia_00_portada.jpg
+  feed_facebook:
+  - media/2026-12-navidad/30dic_1200pm/01_SS16.jpg
+  - media/2026-12-navidad/30dic_1200pm/02_SS42.jpg
+  - media/2026-12-navidad/30dic_1200pm/03_SS17.jpg
+  - media/2026-12-navidad/30dic_1200pm/04_SS20.jpg
+  - media/2026-12-navidad/30dic_1200pm/05_SS18.jpg
+  - media/2026-12-navidad/30dic_1200pm/06_SS21.jpg
+  - media/2026-12-navidad/30dic_1200pm/07_SS43.jpg
+  - media/2026-12-navidad/30dic_1200pm/08_SS44.jpg
+  - media/2026-12-navidad/30dic_1200pm/09_SS45.jpg
+  - media/2026-12-navidad/30dic_1200pm/10_SS46.jpg
+- id: 2026-12-30-1900
+  at: '2026-12-30T19:00:00-06:00'
+  approved: false
+  title: Hielera martillada
+  codes:
+  - SS53
+  caption: |-
+    El brindis de fin de año empieza con hielo 🥂 Hielera de acero martillado con tapa y asa de cobre. Perfecta si te toca ser anfitrión.
+
+    Código SS53: [ENLACE]
+  feed:
+  - media/2026-12-navidad/30dic_700pm/01_SS53.jpg
+  stories:
+  - media/2026-12-navidad/30dic_700pm/historia_01_SS53.jpg
+- id: 2026-12-31-1000
+  at: '2026-12-31T10:00:00-06:00'
+  approved: false
+  title: Carrusel Estrena en Año Nuevo
+  codes:
+  - SS32
+  - SS42
+  - SS13
+  - SS35
+  - SS44
+  - SS47
+  - SS53
+  - SS04
+  caption: |-
+    En Honduras el Año Nuevo se recibe estrenando 🎉 Te dejamos 8 ideas para empezar el 2027 con estilo. Abiertos de 8:00 a. m. a 8:00 p. m. Desliza 👉
+
+    Escríbenos con el código del que te guste: [ENLACE]
+  feed:
+  - media/2026-12-navidad/31dic_1000am/00_portada.jpg
+  - media/2026-12-navidad/31dic_1000am/01_SS32.jpg
+  - media/2026-12-navidad/31dic_1000am/02_SS42.jpg
+  - media/2026-12-navidad/31dic_1000am/03_SS13.jpg
+  - media/2026-12-navidad/31dic_1000am/04_SS35.jpg
+  - media/2026-12-navidad/31dic_1000am/05_SS44.jpg
+  - media/2026-12-navidad/31dic_1000am/06_SS47.jpg
+  - media/2026-12-navidad/31dic_1000am/07_SS53.jpg
+  - media/2026-12-navidad/31dic_1000am/08_SS04.jpg
+  stories:
+  - media/2026-12-navidad/31dic_1000am/historia_00_portada.jpg
+- id: 2027-01-01-1100
+  at: '2027-01-01T11:00:00-06:00'
+  approved: false
+  title: Saludo Feliz Año Nuevo
+  codes: []
+  caption: |-
+    ¡Feliz Año Nuevo 2027! 🎉 Gracias por un gran año junto a ustedes. Nos vemos en enero con más novedades.
+
+    La familia Style & Shop.
+  feed:
+  - media/2026-12-navidad/1ene_1100am/1_feed.jpg
+  stories:
+  - media/2026-12-navidad/1ene_1100am/historia.jpg
