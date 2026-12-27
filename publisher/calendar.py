@@ -59,6 +59,7 @@ class Calendar:
     hashtags: str
     sold: set[str]
     root: Path
+    story_text: str = ""
 
     @classmethod
     def load(cls, path: Path) -> "Calendar":
@@ -67,7 +68,7 @@ class Calendar:
         sold = {str(c).upper() for c in (raw.get("sold") or [])}
         posts = [_parse_post(p, root) for p in raw.get("posts") or []]
         return cls(posts=sorted(posts, key=lambda p: p.at), hashtags=raw.get("hashtags", "").strip(),
-                   sold=sold, root=root)
+                   sold=sold, root=root, story_text=str(raw.get("story_text") or "").strip())
 
     # Sold one-of-a-kind items come out of every post that hasn't gone out yet.
     def without_sold(self, images: list[Path]) -> list[Path]:

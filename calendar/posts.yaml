@@ -3,6 +3,8 @@
 # When a one-of-a-kind item sells, add its code under sold: and it comes out of every post still to go.
 # [ENLACE] becomes the WhatsApp link on Facebook and "enlace en la bio" on Instagram.
 # Stories: carousels post their cover as a story; product stories for WhatsApp Status stay in the media folder.
+# story_text is printed on every story: Meta's API can't add tappable link stickers.
+story_text: "WhatsApp +504 9481-9120"
 hashtags: '#StyleAndShopHN #RegalosDeNavidad #Honduras #ModaHonduras'
 sold: []
 posts:

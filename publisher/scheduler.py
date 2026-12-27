@@ -9,6 +9,7 @@ from .facebook import FacebookPage
 from .graph import GraphError
 from .instagram import InstagramAccount
 from .media_host import MediaHost
+from .stamp import stamp_story
 from .state import State
 
 log = logging.getLogger("publisher")
@@ -80,6 +81,7 @@ def _publish(cal: Calendar, post: Post, target: str, *, fb, ig, host, whatsapp_n
     story = post.stories[index]
     if set(CODE_RE.findall(story.name)) & cal.sold:
         raise SkipTarget("product sold")
+    story = stamp_story(story, cal.story_text)
     if platform == "facebook":
         return fb.post_story(story)
     return ig.post_story(host.url_for(story))

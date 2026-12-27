@@ -32,3 +32,16 @@ def test_validate_ok_and_catches_wrong_size(tmp_calendar):
     from PIL import Image
     Image.new("RGB", (1080, 1080)).save(cal.posts[0].feed[1], "JPEG")
     assert any("expected 4:5" in p for p in validate(cal))
+
+
+def test_story_text_is_printed(tmp_calendar):
+    from PIL import Image
+    from publisher.stamp import stamp_story
+    cal = Calendar.load(tmp_calendar)
+    src = cal.posts[0].stories[0]
+    out = stamp_story(src, "WhatsApp +504 9481-9120 · wa.me/50494819120")
+    assert out != src and out.name == src.name
+    with Image.open(out) as im:
+        assert im.size == (1080, 1920) and im.format == "JPEG"
+        assert im.getpixel((540, int(1920 * 0.925)))[0] < 250  # pill drawn over white
+    assert stamp_story(src, "") == src
