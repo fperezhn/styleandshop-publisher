@@ -34,14 +34,23 @@ def test_validate_ok_and_catches_wrong_size(tmp_calendar):
     assert any("expected 4:5" in p for p in validate(cal))
 
 
-def test_story_text_is_printed(tmp_calendar):
+def test_stamping_real_images():
+    from pathlib import Path
     from PIL import Image
-    from publisher.stamp import stamp_story
-    cal = Calendar.load(tmp_calendar)
-    src = cal.posts[0].stories[0]
-    out = stamp_story(src, "WhatsApp +504 9481-9120 · wa.me/50494819120")
-    assert out != src and out.name == src.name
-    with Image.open(out) as im:
-        assert im.size == (1080, 1920) and im.format == "JPEG"
-        assert im.getpixel((540, int(1920 * 0.925)))[0] < 250  # pill drawn over white
-    assert stamp_story(src, "") == src
+    from publisher.calendar import Calendar
+    from publisher.stamp import find_button, find_tiles, stamp_feed, stamp_story
+    cal = Calendar.load(Path(__file__).resolve().parent.parent / "calendar" / "posts.yaml")
+    for post in cal.posts:
+        for img in post.feed:
+            out = stamp_feed(img, post.codes)
+            if "portada" in img.name:
+                assert out != img, f"{img}: tiles not labelled"
+                assert len(find_tiles(Image.open(img))) == min(6, len(post.codes))
+            with Image.open(out) as im:
+                assert im.size == (1080, 1350)
+        for img in post.stories:
+            if post.codes:
+                assert find_button(Image.open(img)) is not None, img
+            out = stamp_story(img, "WhatsApp +504 9481-9120", post.codes)
+            with Image.open(out) as im:
+                assert im.size == (1080, 1920) and im.format == "JPEG"

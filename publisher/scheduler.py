@@ -9,7 +9,7 @@ from .facebook import FacebookPage
 from .graph import GraphError
 from .instagram import InstagramAccount
 from .media_host import MediaHost
-from .stamp import stamp_story
+from .stamp import stamp_feed, stamp_story
 from .state import State
 
 log = logging.getLogger("publisher")
@@ -72,6 +72,7 @@ def _publish(cal: Calendar, post: Post, target: str, *, fb, ig, host, whatsapp_n
         images = cal.feed_for(post, platform)
         if not images:
             raise SkipTarget("no unsold images left")
+        images = [stamp_feed(p, post.codes) for p in images]
         caption = render_caption(post, platform, cal.hashtags, whatsapp_number)
         if platform == "facebook":
             return fb.post_multi_photo(images, caption)
@@ -81,7 +82,7 @@ def _publish(cal: Calendar, post: Post, target: str, *, fb, ig, host, whatsapp_n
     story = post.stories[index]
     if set(CODE_RE.findall(story.name)) & cal.sold:
         raise SkipTarget("product sold")
-    story = stamp_story(story, cal.story_text)
+    story = stamp_story(story, cal.story_text, post.codes)
     if platform == "facebook":
         return fb.post_story(story)
     return ig.post_story(host.url_for(story))
