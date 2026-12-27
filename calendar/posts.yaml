@@ -8,7 +8,7 @@ sold: []
 posts:
 - id: 2026-12-22-1200
   at: '2026-12-22T12:00:00-06:00'
-  approved: false
+  approved: true
   title: Carrusel Guía de regalos navideños
   codes:
   - SS12
@@ -39,7 +39,7 @@ posts:
   - media/2026-12-navidad/22dic_1200pm/historia_00_portada.jpg
 - id: 2026-12-22-1900
   at: '2026-12-22T19:00:00-06:00'
-  approved: false
+  approved: true
   title: Bolso Nine West blanco
   codes:
   - SS12
@@ -53,7 +53,7 @@ posts:
   - media/2026-12-navidad/22dic_700pm/historia_01_SS12.jpg
 - id: 2026-12-23-1200
   at: '2026-12-23T12:00:00-06:00'
-  approved: false
+  approved: true
   title: Carrusel Bolsos para regalar
   codes:
   - SS05
@@ -82,7 +82,7 @@ posts:
   - media/2026-12-navidad/23dic_1200pm/historia_00_portada.jpg
 - id: 2026-12-23-1900
   at: '2026-12-23T19:00:00-06:00'
-  approved: false
+  approved: true
   title: Set de 4 tazas Moscow Mule
   codes:
   - SS47
@@ -96,7 +96,7 @@ posts:
   - media/2026-12-navidad/23dic_700pm/historia_01_SS47.jpg
 - id: 2026-12-24-0900
   at: '2026-12-24T09:00:00-06:00'
-  approved: false
+  approved: true
   title: Flats Michael Kors negras
   codes:
   - SS16
@@ -110,7 +110,7 @@ posts:
   - media/2026-12-navidad/24dic_900am/historia_01_SS16.jpg
 - id: 2026-12-24-1200
   at: '2026-12-24T12:00:00-06:00'
-  approved: false
+  approved: true
   title: Carrusel Mochilas de marca
   codes:
   - SS01
@@ -133,7 +133,7 @@ posts:
   - media/2026-12-navidad/24dic_1200pm/historia_00_portada.jpg
 - id: 2026-12-25-1000
   at: '2026-12-25T10:00:00-06:00'
-  approved: false
+  approved: true
   title: Saludo Feliz Navidad
   codes: []
   caption: |-
@@ -146,7 +146,7 @@ posts:
   - media/2026-12-navidad/25dic_1000am/historia.jpg
 - id: 2026-12-26-1200
   at: '2026-12-26T12:00:00-06:00'
-  approved: false
+  approved: true
   title: Carrusel Tenis Nike
   codes:
   - SS33
@@ -173,7 +173,7 @@ posts:
   - media/2026-12-navidad/26dic_1200pm/historia_00_portada.jpg
 - id: 2026-12-26-1900
   at: '2026-12-26T19:00:00-06:00'
-  approved: false
+  approved: true
   title: Tote GUESS rosa
   codes:
   - SS06
@@ -187,7 +187,7 @@ posts:
   - media/2026-12-navidad/26dic_700pm/historia_01_SS06.jpg
 - id: 2026-12-27-1200
   at: '2026-12-27T12:00:00-06:00'
-  approved: false
+  approved: true
   title: Carrusel Para tu hogar
   codes:
   - SS47
@@ -231,7 +231,7 @@ posts:
   - media/2026-12-navidad/27dic_1200pm/10_SS54.jpg
 - id: 2026-12-27-1900
   at: '2026-12-27T19:00:00-06:00'
-  approved: false
+  approved: true
   title: Reloj de mesa dorado
   codes:
   - SS51
@@ -245,7 +245,7 @@ posts:
   - media/2026-12-navidad/27dic_700pm/historia_01_SS51.jpg
 - id: 2026-12-28-1200
   at: '2026-12-28T12:00:00-06:00'
-  approved: false
+  approved: true
   title: Carrusel Tenis Adidas
   codes:
   - SS31
@@ -272,7 +272,7 @@ posts:
   - media/2026-12-navidad/28dic_1200pm/historia_00_portada.jpg
 - id: 2026-12-28-1900
   at: '2026-12-28T19:00:00-06:00'
-  approved: false
+  approved: true
   title: Mocasines ALDO café
   codes:
   - SS20
@@ -286,7 +286,7 @@ posts:
   - media/2026-12-navidad/28dic_700pm/historia_01_SS20.jpg
 - id: 2026-12-29-1200
   at: '2026-12-29T12:00:00-06:00'
-  approved: false
+  approved: true
   title: Carrusel Más tenis de marca
   codes:
   - SS24
@@ -313,7 +313,7 @@ posts:
   - media/2026-12-navidad/29dic_1200pm/historia_00_portada.jpg
 - id: 2026-12-29-1900
   at: '2026-12-29T19:00:00-06:00'
-  approved: false
+  approved: true
   title: Bolso Nine West blanco (repetición)
   codes:
   - SS12
@@ -327,7 +327,7 @@ posts:
   - media/2026-12-navidad/29dic_700pm/historia_01_SS12.jpg
 - id: 2026-12-30-1200
   at: '2026-12-30T12:00:00-06:00'
-  approved: false
+  approved: true
   title: Carrusel Flats, sandalias y más
   codes:
   - SS16
@@ -371,7 +371,7 @@ posts:
   - media/2026-12-navidad/30dic_1200pm/10_SS46.jpg
 - id: 2026-12-30-1900
   at: '2026-12-30T19:00:00-06:00'
-  approved: false
+  approved: true
   title: Hielera martillada
   codes:
   - SS53
@@ -385,7 +385,7 @@ posts:
   - media/2026-12-navidad/30dic_700pm/historia_01_SS53.jpg
 - id: 2026-12-31-1000
   at: '2026-12-31T10:00:00-06:00'
-  approved: false
+  approved: true
   title: Carrusel Estrena en Año Nuevo
   codes:
   - SS32
@@ -414,7 +414,7 @@ posts:
   - media/2026-12-navidad/31dic_1000am/historia_00_portada.jpg
 - id: 2027-01-01-1100
   at: '2027-01-01T11:00:00-06:00'
-  approved: false
+  approved: true
   title: Saludo Feliz Año Nuevo
   codes: []
   caption: |-
