@@ -19,11 +19,13 @@ def test_facebook_multi_photo(tmp_calendar):
     responses.add_callback(responses.POST, f"{B}/123/photos",
                            callback=lambda r: (200, {}, json.dumps({"id": next(ids)})))
     responses.add(responses.POST, f"{B}/123/feed", json={"id": "123_999"})
+    responses.add(responses.GET, f"{B}/123", json={"access_token": "PAGE_TOKEN", "id": "123"})
     fb = FacebookPage(Graph("t", backoff=0), "123")
     assert fb.post_multi_photo(cal.posts[0].feed, "hola") == "123_999"
+    assert all("access_token=PAGE_TOKEN" in c.request.url for c in responses.calls if c.request.method == "POST")
     body = parse_qs(responses.calls[-1].request.body)
     assert json.loads(body["attached_media[2]"][0]) == {"media_fbid": "p3"}
-    assert b'name="published"' in responses.calls[0].request.body
+    assert b'name="published"' in responses.calls[1].request.body  # call 0 fetches the Page token
 
 
 @responses.activate

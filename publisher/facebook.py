@@ -13,8 +13,20 @@ FB_MAX_PHOTOS = 10
 
 class FacebookPage:
     def __init__(self, graph: Graph, page_id: str):
-        self.g = graph
+        self._user_graph = graph
+        self._page_graph: Graph | None = None
         self.page_id = page_id
+
+    @property
+    def g(self) -> Graph:
+        """Page posts must be made with the Page's own token, which the system user token can fetch."""
+        if self._page_graph is None:
+            try:
+                token = self._user_graph.get(self.page_id, fields="access_token").get("access_token")
+            except GraphError:
+                token = None
+            self._page_graph = self._user_graph.with_token(token) if token else self._user_graph
+        return self._page_graph
 
     def _upload(self, path: Path, published: bool, caption: str | None = None) -> dict:
         with open(path, "rb") as fh:

@@ -61,6 +61,11 @@ class Graph:
         assert last is not None
         raise last
 
+    def with_token(self, token: str) -> "Graph":
+        g = Graph(token, session=self.session, retries=self.retries, backoff=self.backoff, timeout=self.timeout)
+        g.base = self.base
+        return g
+
     def get(self, path: str, **params: Any) -> dict:
         return self._call("GET", path, params=_encode(params))
 
