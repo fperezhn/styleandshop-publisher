@@ -112,14 +112,20 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.cmd == "check":
         ok = True
-        for label, obj, fields in [("Page", cfg.page_id, "name,followers_count"),
+        for label, obj, fields in [("Page", cfg.page_id, "name,followers_count,instagram_business_account{id,username}"),
                                    ("Instagram", cfg.ig_user_id, "username,followers_count"),
                                    ("Ad account", cfg.ad_account_id and (cfg.ad_account_id if cfg.ad_account_id.startswith("act_") else f"act_{cfg.ad_account_id}"), "name,currency,account_status")]:
             if not obj:
                 print(f"{label}: not set")
                 continue
             try:
-                print(f"{label}: OK", graph.get(obj, fields=fields))
+                info = graph.get(obj, fields=fields)
+                if label == "Instagram" and "username" not in info:
+                    ok = False
+                    print(f"Instagram: WRONG ID {obj} is not an Instagram account. Use the id under "
+                          f"instagram_business_account in the Page line above as IG_USER_ID.")
+                    continue
+                print(f"{label}: OK", info)
             except GraphError as exc:
                 ok = False
                 print(f"{label}: FAILED {exc}")
