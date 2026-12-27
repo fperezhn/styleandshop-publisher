@@ -200,15 +200,43 @@
   "2026-12-27-1200": {
     "fb_feed": {
       "attempts": 1,
+      "codes": [
+        "SS47",
+        "SS49",
+        "SS48",
+        "SS53",
+        "SS52",
+        "SS55",
+        "SS51",
+        "SS50",
+        "SS56",
+        "SS54"
+      ],
       "error": "POST 110445191905269/photos: (#200) Unpublished posts must be posted to a page as the page itself.",
-      "status": "failed",
-      "updated": "2026-12-27T18:13:07+00:00"
+      "media_id": "110445191905269_1175308495421802",
+      "published_at": "2026-12-27T18:16:36+00:00",
+      "status": "published",
+      "updated": "2026-12-27T18:16:54+00:00"
     },
     "fb_story_0": {
       "attempts": 1,
+      "codes": [
+        "SS47",
+        "SS49",
+        "SS48",
+        "SS53",
+        "SS52",
+        "SS55",
+        "SS51",
+        "SS50",
+        "SS56",
+        "SS54"
+      ],
       "error": "POST 110445191905269/photos: (#200) Unpublished posts must be posted to a page as the page itself.",
-      "status": "failed",
-      "updated": "2026-12-27T18:13:07+00:00"
+      "media_id": "2123981155175575",
+      "published_at": "2026-12-27T18:16:36+00:00",
+      "status": "published",
+      "updated": "2026-12-27T18:16:58+00:00"
     },
     "ig_feed": {
       "codes": [
