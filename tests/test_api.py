@@ -56,3 +56,16 @@ def test_metrics_falls_back_one_by_one():
     responses.add(responses.GET, f"{B}/m/insights", json={"data": [{"name": "reach", "values": [{"value": 50}]}]})
     responses.add(responses.GET, f"{B}/m/insights", json={"error": {"message": "bad metric", "code": 100}}, status=400)
     assert metrics(Graph("t", backoff=0), "m", ["reach", "views"]) == {"reach": 50}
+
+
+@responses.activate
+def test_instagram_publish_retries_when_media_not_ready(monkeypatch):
+    import publisher.instagram as igmod
+    monkeypatch.setattr(igmod.time, "sleep", lambda s: None)
+    responses.add(responses.POST, f"{B}/ig/media", json={"id": "c9"})
+    responses.add(responses.GET, f"{B}/c9", json={"status_code": "FINISHED"})
+    responses.add(responses.POST, f"{B}/ig/media_publish",
+                  json={"error": {"message": "Media ID is not available", "code": 9007}}, status=400)
+    responses.add(responses.POST, f"{B}/ig/media_publish", json={"id": "m9"})
+    ig = InstagramAccount(Graph("t", backoff=0), "ig", poll_seconds=0)
+    assert ig.post_story("https://x/s.jpg") == "m9"

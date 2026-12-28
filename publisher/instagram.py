@@ -36,7 +36,17 @@ class InstagramAccount:
 
     def _publish(self, container_id: str) -> str:
         self._wait(container_id)
-        return self.g.post(f"{self.ig}/media_publish", creation_id=container_id)["id"]
+        # Instagram sometimes reports a container ready before it can be published
+        # ("Media ID is not available", code 9007): wait and try again.
+        for attempt in range(6):
+            try:
+                return self.g.post(f"{self.ig}/media_publish", creation_id=container_id)["id"]
+            except GraphError as exc:
+                not_ready = exc.code == 9007 or "not available" in str(exc) or "not ready" in str(exc)
+                if not not_ready or attempt == 5:
+                    raise
+                time.sleep(max(self.poll_seconds, 1) * 3)
+        raise GraphError("unreachable")
 
     def quota_left(self) -> int | None:
         try:
