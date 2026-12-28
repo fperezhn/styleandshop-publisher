@@ -274,5 +274,40 @@
       "status": "published",
       "updated": "2026-12-27T18:14:23+00:00"
     }
+  },
+  "2026-12-27-1900": {
+    "fb_feed": {
+      "codes": [
+        "SS51"
+      ],
+      "media_id": "110445191905269_1175560425396609",
+      "published_at": "2026-12-28T01:13:56+00:00",
+      "status": "published",
+      "updated": "2026-12-28T01:14:04+00:00"
+    },
+    "fb_story_0": {
+      "codes": [
+        "SS51"
+      ],
+      "media_id": "1883780522665702",
+      "published_at": "2026-12-28T01:13:56+00:00",
+      "status": "published",
+      "updated": "2026-12-28T01:14:09+00:00"
+    },
+    "ig_feed": {
+      "codes": [
+        "SS51"
+      ],
+      "media_id": "17964803961292733",
+      "published_at": "2026-12-28T01:13:56+00:00",
+      "status": "published",
+      "updated": "2026-12-28T01:14:54+00:00"
+    },
+    "ig_story_0": {
+      "attempts": 1,
+      "error": "POST 17841457162634754/media_publish: Media ID is not available",
+      "status": "failed",
+      "updated": "2026-12-28T01:15:00+00:00"
+    }
   }
 }
