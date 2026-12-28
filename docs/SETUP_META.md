@@ -75,3 +75,15 @@ Repository → Settings → Secrets and variables → Actions.
 2. Actions → **Publish due posts** → Run workflow with *dry run* ticked: it lists what would go out.
 3. In `calendar/posts.yaml`, set `approved: true` on the posts you want, and set `PUBLISH_PAUSED` to `false`.
 4. From then on, every 10 minutes the workflow publishes approved posts whose time has come and records them in `state/published.json`. Every Monday at 7:00 a.m. a report lands in `reports/`.
+
+## 8. Reliable timing (Cloudflare cron)
+
+GitHub's built-in schedule is best-effort: on 27 Dec it ran 2 times in 7 hours instead of every 10 minutes. A small Cloudflare Worker starts the publish workflow every 5 minutes instead. It costs nothing extra on the Workers free allowance.
+
+1. **GitHub token:** GitHub → Settings → Developer settings → Fine-grained tokens → Generate new token. Repository access: only `styleandshop-publisher`. Permissions: **Actions: Read and write**. Expiration: the longest offered (set a reminder to renew). Copy the token.
+2. **Worker:** Cloudflare dashboard → Workers & Pages → Create → Create Worker → name `styleandshop-publisher-cron` → Deploy. Then **Edit code**, replace everything with the contents of `worker/index.js` from this repository, and **Deploy**.
+3. **Secret:** the Worker → Settings → Variables and Secrets → Add → type **Secret**, name `GITHUB_TOKEN`, value the token from step 1.
+4. **Schedule:** the Worker → Settings → Trigger events → Add → **Cron trigger** → `*/5 * * * *`.
+5. **Test:** open the Worker's URL (`https://styleandshop-publisher-cron.<your-subdomain>.workers.dev`). It should say `GitHub answered 204`, and a new "Publish due posts" run appears in Actions.
+
+The publisher only posts approved posts that are due and records each one, so runs every 5 minutes never post twice.
