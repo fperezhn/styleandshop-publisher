@@ -379,9 +379,16 @@
         "SS34"
       ],
       "media_id": "18128426498516900",
+      "metrics": {
+        "reach": 52,
+        "replies": 0,
+        "shares": 1,
+        "total_interactions": 2,
+        "views": 71
+      },
       "published_at": "2026-12-28T18:13:18+00:00",
       "status": "published",
-      "updated": "2026-12-28T18:14:28+00:00"
+      "updated": "2026-12-29T18:07:27+00:00"
     }
   },
   "2026-12-28-1900": {
@@ -420,6 +427,68 @@
       "published_at": "2026-12-29T01:06:27+00:00",
       "status": "published",
       "updated": "2026-12-29T01:06:53+00:00"
+    }
+  },
+  "2026-12-29-1200": {
+    "fb_feed": {
+      "codes": [
+        "SS24",
+        "SS36",
+        "SS28",
+        "SS29",
+        "SS27",
+        "SS19",
+        "SS25"
+      ],
+      "media_id": "110445191905269_1177363568549628",
+      "published_at": "2026-12-29T18:06:16+00:00",
+      "status": "published",
+      "updated": "2026-12-29T18:06:32+00:00"
+    },
+    "fb_story_0": {
+      "codes": [
+        "SS24",
+        "SS36",
+        "SS28",
+        "SS29",
+        "SS27",
+        "SS19",
+        "SS25"
+      ],
+      "media_id": "1044259671437594",
+      "published_at": "2026-12-29T18:06:16+00:00",
+      "status": "published",
+      "updated": "2026-12-29T18:06:37+00:00"
+    },
+    "ig_feed": {
+      "codes": [
+        "SS24",
+        "SS36",
+        "SS28",
+        "SS29",
+        "SS27",
+        "SS19",
+        "SS25"
+      ],
+      "media_id": "18120891680144360",
+      "published_at": "2026-12-29T18:06:16+00:00",
+      "status": "published",
+      "updated": "2026-12-29T18:07:20+00:00"
+    },
+    "ig_story_0": {
+      "codes": [
+        "SS24",
+        "SS36",
+        "SS28",
+        "SS29",
+        "SS27",
+        "SS19",
+        "SS25"
+      ],
+      "media_id": "18165426130512342",
+      "published_at": "2026-12-29T18:06:16+00:00",
+      "status": "published",
+      "updated": "2026-12-29T18:07:26+00:00"
     }
   }
 }
