@@ -2,7 +2,10 @@ name: Publish due posts
 
 on:
   schedule:
-    - cron: "*/10 * * * *"   # every 10 minutes; GitHub may run a few minutes late
+    # Backup only. GitHub's schedule is best-effort: from 27 to 29 Dec it ran 7 times
+    # instead of ~300 (GitHub drops scheduled runs under load, worst at the top of the hour).
+    # The reliable trigger is the Cloudflare Worker in worker/ (docs/SETUP_META.md, step 8).
+    - cron: "7-57/10 * * * *"   # minutes 7, 17, ... 57: avoids the top of the hour
   workflow_dispatch:
     inputs:
       dry_run:
