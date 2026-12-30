@@ -538,9 +538,16 @@
         "SS12"
       ],
       "media_id": "17919385995286439",
+      "metrics": {
+        "reach": 15,
+        "replies": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "views": 18
+      },
       "published_at": "2026-12-30T01:06:20+00:00",
       "status": "published",
-      "updated": "2026-12-30T01:06:47+00:00"
+      "updated": "2026-12-30T22:51:29+00:00"
     }
   },
   "2026-12-30-1200": {
