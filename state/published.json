@@ -664,9 +664,16 @@
         "SS53"
       ],
       "media_id": "18102861788411569",
+      "metrics": {
+        "reach": 16,
+        "replies": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "views": 18
+      },
       "published_at": "2026-12-31T01:06:19+00:00",
       "status": "published",
-      "updated": "2026-12-31T01:06:43+00:00"
+      "updated": "2026-12-31T23:46:16+00:00"
     }
   },
   "2026-12-31-1000": {
