@@ -737,9 +737,16 @@
         "SS04"
       ],
       "media_id": "17880740013593963",
+      "metrics": {
+        "reach": 12,
+        "replies": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "views": 12
+      },
       "published_at": "2026-12-31T16:05:56+00:00",
       "status": "published",
-      "updated": "2026-12-31T16:07:06+00:00"
+      "updated": "2027-01-01T12:40:32+00:00"
     }
   }
 }
